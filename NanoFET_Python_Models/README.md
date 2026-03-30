@@ -1,5 +1,5 @@
 # NanoFET Python Models - 2nm GAAFET Framework
-**Autor:**   
+**Autor:** Luiz Tiago Wilcke   
 **Versão:** 5.0 (Hyper-Engine Extreme & NanoChip VLSI)
 
 ## Descrição do Projeto
